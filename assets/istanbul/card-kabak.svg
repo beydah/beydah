@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="190" viewBox="0 0 480 190" role="img" aria-label="KABAK AI: AI product photography">
+<rect x="3" y="3" width="474" height="184" fill="#111729" stroke="#547486" stroke-width="4"/>
+<rect x="10" y="10" width="460" height="170" fill="none" stroke="#263d53" stroke-width="2"/>
+<path d="M 17 17 h 20 v 4 h -16 v 16 h -4 z M 463 17 h -20 v 4 h 16 v 16 h 4 z M 17 173 h 20 v -4 h -16 v -16 h -4 z M 463 173 h -20 v -4 h 16 v -16 h 4 z" fill="#f5b765"/>
+<circle cx="240" cy="57" r="27" fill="#202b3d" stroke="#f5b765" stroke-width="2"/>
+<text x="240" y="69" text-anchor="middle" font-size="34" fill="#f5b765">✦</text>
+<text x="240" y="117" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="21" letter-spacing="2" fill="#f8e9cf">KABAK AI</text>
+<text x="240" y="147" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#b6c6d0">AI product photography</text>
+</svg>

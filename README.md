@@ -1,47 +1,63 @@
 <div align="center">
-  <img src="./assets/profile-hero/profile-hero-v2.png" alt="Pixel art of a developer at a workbench, with web, automation, and voice tools around them" width="100%" />
+  <img src="./assets/istanbul/istanbul-workshop.gif" width="100%" alt="An animated pixel-art developer workshop overlooking the Bosphorus, with Istanbul's skyline, lanterns, futuristic screens and starships." />
 
   # İlkay Beydah Sağlam
 
-  **A little code. A lot of curiosity.**
+  **AI-Driven Full Stack Developer**
 
-  I build useful web products, automation, and AI tools—from the first sketch to the details that make them dependable.
+  `ISTANBUL` &nbsp; ✦ &nbsp; `BUILDING WITH AI` &nbsp; ✦ &nbsp; `ALWAYS EXPLORING`
 
-  [Website](https://beydahsaglam.com) · [GitHub](https://github.com/beydah) · [LinkedIn](https://linkedin.com/in/beydah)
+  I turn ideas into useful digital products, with a little help from AI and a lot of curiosity.
+
+  [🌐 Website](https://beydahsaglam.com) &nbsp; · &nbsp; [💼 LinkedIn](https://linkedin.com/in/beydah) &nbsp; · &nbsp; [🐙 GitHub](https://github.com/beydah)
 </div>
 
-## Selected work
+---
 
-- [Voice Clone F5-TTS TR](https://github.com/beydah/voice-clone_f5-tts_tr) — Turkish voice-cloning workflows.
-- [N8N AI Agent](https://github.com/beydah/N8N-AI-Agent) — modular workflow exports for AI-assisted automation.
-- [Social Media Database](https://github.com/beydah/Social-Media-Database) — a reusable relational database template.
-- [Kabak AI](https://github.com/beydah/Kabak-AI) — AI-assisted product photography for commerce.
+## 🧭 The Adventure
 
-## Toolkit
+Hey, I'm Beydah — a full stack developer who enjoys building at the intersection of product, code and AI. From thoughtful interfaces to automated workflows, I like making complex things feel simple and useful.
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-149ECA?logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-111111?logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white" alt="Supabase" />
+🌙 **Current quest:** explore how AI can help people build, create and work better.
+
+## ⚔️ Choose a Project
+
+<table align="center">
+  <tr>
+    <td width="50%"><a href="https://github.com/beydah/Kabak-AI"><img src="./assets/istanbul/card-kabak.svg" alt="Kabak AI — AI product photography" /></a></td>
+    <td width="50%"><a href="https://github.com/beydah/Biolink-AI"><img src="./assets/istanbul/card-biolink.svg" alt="Biolink AI — links and an AI-enhanced digital twin" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/beydah/N8N-AI-Agent"><img src="./assets/istanbul/card-n8n.svg" alt="N8N AI Agent — AI workflow automation" /></a></td>
+    <td width="50%"><a href="https://github.com/beydah/Social-Media-Database"><img src="./assets/istanbul/card-social.svg" alt="Social Media Database — a customizable social data foundation" /></a></td>
+  </tr>
+</table>
+
+## 🛠️ The Toolkit
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-152033?style=for-the-badge&amp;logo=typescript&amp;logoColor=71D7DF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-152033?style=for-the-badge&amp;logo=react&amp;logoColor=71D7DF" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-152033?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Python-152033?style=for-the-badge&amp;logo=python&amp;logoColor=F5B765" alt="Python" />
+  <img src="https://img.shields.io/badge/PostgreSQL-152033?style=for-the-badge&amp;logo=postgresql&amp;logoColor=71D7DF" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-152033?style=for-the-badge&amp;logo=supabase&amp;logoColor=71D7DF" alt="Supabase" />
+  <img src="https://img.shields.io/badge/n8n-152033?style=for-the-badge&amp;logo=n8n&amp;logoColor=E9A3BD" alt="n8n" />
 </p>
 
-## GitHub
+## 🗺️ Explorer's Log
 
-<p>
+<div align="center">
   <img src="./profile/stats.svg" alt="GitHub statistics for beydah" />
-</p>
-
-<p>
+  <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/contributions-dark.svg" />
     <img src="./profile/contributions.svg" alt="GitHub contribution graph" />
   </picture>
-</p>
+</div>
 
-<p>
-  <img src="https://streak-stats.demolab.com?user=beydah&theme=windows-dark&border_radius=5" alt="GitHub contribution streak for beydah" />
-</p>
+---
 
+<div align="center">
+  <sub>From Istanbul to the stars ✦ Keep building, keep exploring.</sub>
+</div>
