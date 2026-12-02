@@ -1,8 +1,16 @@
-<div align="center">
-  <a href="#projects">
-    <img src="./assets/arcade/start-screen.gif" width="100%" alt="Beydah the Developer, a 1990s pixel-art game start screen. A developer avatar stands beside a CRT in an Istanbul workshop. Select the banner to see the projects." />
-  </a>
+<details>
+<summary><img src="./assets/arcade/bosphorus-start.svg" width="960" alt="Beydah, Full Stack Developer. Press Start to open the project menu." /></summary>
 
+<p align="center"><img src="./assets/arcade/bosphorus-online.svg" width="960" alt="Signal online. The Bosphorus terminal is powered up." /></p>
+
+<p align="center">
+  <a href="#projects">Projects</a> &nbsp; · &nbsp;
+  <a href="https://beydahsaglam.com">Website</a> &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/beydah">LinkedIn</a>
+</p>
+</details>
+
+<div align="center">
   # İlkay Beydah Sağlam
 
   **AI-Driven Full Stack Developer**
