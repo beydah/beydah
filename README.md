@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./assets/istanbul/istanbul-workshop.gif" width="100%" alt="An animated pixel-art developer workshop overlooking the Bosphorus, with Istanbul's skyline, lanterns, futuristic screens and starships." />
+  <a href="#projects">
+    <img src="./assets/arcade/start-screen.gif" width="100%" alt="Beydah the Developer, a 1990s pixel-art game start screen. A developer avatar stands beside a CRT in an Istanbul workshop. Select the banner to see the projects." />
+  </a>
 
   # İlkay Beydah Sağlam
 
@@ -19,6 +21,8 @@
 Hey, I'm Beydah — a full stack developer who enjoys building at the intersection of product, code and AI. From thoughtful interfaces to automated workflows, I like making complex things feel simple and useful.
 
 🌙 **Current quest:** explore how AI can help people build, create and work better.
+
+<a name="projects"></a>
 
 ## ⚔️ Choose a Project
 
