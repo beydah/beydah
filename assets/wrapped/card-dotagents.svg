@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="172" viewBox="0 0 480 172" role="img" aria-labelledby="title desc">
+  <title id="title">DotAgents</title>
+  <desc id="desc">Portable skills, tools and workflows</desc>
+  <rect x="1" y="1" width="478" height="170" rx="20" fill="#d3ff43" stroke="#101014" stroke-width="2"/>
+  <text x="24" y="35" fill="#101014" font-family="monospace" font-weight="700" font-size="15" letter-spacing="1.4">AGENT TOOLKIT</text>
+  <text x="24" y="95" fill="#101014" font-family="system-ui, sans-serif" font-weight="850" font-size="35" letter-spacing="-1.5">DotAgents</text>
+  <text x="24" y="133" fill="#101014" font-family="system-ui, sans-serif" font-size="18">Portable skills, tools and workflows</text>
+  <g transform="translate(419 24)" fill="none" stroke="#101014" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M1 12h22M4 4l16 16M4 20 20 4"/></g>
+</svg>
