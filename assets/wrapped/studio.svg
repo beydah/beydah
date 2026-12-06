@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="228" viewBox="0 0 880 228" role="img" aria-labelledby="studio-title studio-description">
+  <title id="studio-title">Beydah — AI-driven full-stack developer</title>
+  <desc id="studio-description">An Istanbul developer working on web products, coding agents, and workflow automation.</desc>
+  <style>
+    .display { font-family: system-ui, sans-serif; font-weight: 800 }
+    .label { font-family: ui-monospace, monospace; font-weight: 700; letter-spacing: 1.2px }
+    .signal { animation: blink 5s ease-in-out 3 }
+    @keyframes blink { 50% { opacity: .35 } }
+    @media (prefers-reduced-motion: reduce) { .signal { animation: none } }
+  </style>
+  <rect x="1" y="1" width="878" height="226" rx="23" fill="#101014" stroke="#43434d" stroke-width="2"/>
+  <circle class="signal" cx="39" cy="48" r="5" fill="#d3ff43"/>
+  <text class="label" x="56" y="54" font-size="17" fill="#d9d6e0">ISTANBUL, TÜRKİYE</text>
+  <text class="display" x="33" y="132" font-size="72" letter-spacing="-3" fill="#f7f5f0">Beydah</text>
+  <text class="display" x="37" y="171" font-size="24" fill="#f7f5f0">AI-driven full-stack</text>
+  <text class="display" x="37" y="199" font-size="24" fill="#f7f5f0">developer</text>
+
+  <g fill="#101014">
+    <rect x="356" y="24" width="500" height="86" rx="17" fill="#d3ff43"/>
+    <text class="display" x="379" y="77" font-size="34">Web products</text>
+    <path d="M793 52l-15 15 15 15m17-30 15 15-15 15m-12 5 8-40" fill="none" stroke="#101014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="356" y="122" width="237" height="82" rx="17" fill="#ff50a6"/>
+    <text class="display" x="379" y="173" font-size="30">AI agents</text>
+    <path d="M555 152v22m-11-11h22m-19-8 16 16m0-16-16 16" fill="none" stroke="#101014" stroke-width="2.5" stroke-linecap="round"/>
+
+    <rect x="605" y="122" width="251" height="82" rx="17" fill="#c9b4fd"/>
+    <text class="display" x="628" y="173" font-size="28">Automation</text>
+    <path d="M818 162h15m-8-8 8 8-8 8" fill="none" stroke="#101014" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

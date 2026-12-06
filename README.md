@@ -19,10 +19,7 @@
 
 ## About
 
-<picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/wrapped/studio.gif" />
-  <img src="./assets/wrapped/studio.png" alt="Beydah, full-stack development across product, code, and AI" />
-</picture>
+<img src="./assets/wrapped/studio.svg" alt="Beydah, AI-driven full-stack developer in Istanbul" width="100%" />
 
 I build web products, automation workflows, and tools for AI-assisted development in Istanbul. I write about what I learn and share the projects I’m building.
 
@@ -31,22 +28,23 @@ I build web products, automation workflows, and tools for AI-assisted developmen
 ## Toolkit
 
 <p>
+  <img src="./assets/wrapped/badge-codex.svg" alt="Codex" />
+  <img src="./assets/wrapped/badge-claude.svg" alt="Claude" />
+  <img src="./assets/wrapped/badge-antigravity.svg" alt="Antigravity" />
+</p>
+<p>
   <img src="./assets/wrapped/badge-typescript.svg" alt="TypeScript" />
   <img src="./assets/wrapped/badge-react.svg" alt="React" />
   <img src="./assets/wrapped/badge-nextjs.svg" alt="Next.js" />
   <img src="./assets/wrapped/badge-python.svg" alt="Python" />
-  <img src="./assets/wrapped/badge-postgres.svg" alt="PostgreSQL" />
-  <img src="./assets/wrapped/badge-supabase.svg" alt="Supabase" />
+</p>
+<p>
   <img src="./assets/wrapped/badge-n8n.svg" alt="n8n" />
+  <img src="./assets/wrapped/badge-supabase.svg" alt="Supabase" />
+  <img src="./assets/wrapped/badge-vercel.svg" alt="Vercel" />
 </p>
 
-<details>
-  <summary>GitHub activity</summary>
-  <br />
-  <img src="./profile/stats.svg" alt="Public GitHub statistics for beydah" />
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/contributions-dark.svg" />
-    <img src="./profile/contributions.svg" alt="GitHub contribution graph" />
-  </picture>
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/contributions-dark.svg" />
+  <img src="./profile/contributions.svg" alt="Animated lime snake on Beydah’s GitHub contribution calendar" width="100%" />
+</picture>

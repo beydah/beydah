@@ -1,0 +1,21 @@
+name: Verify profile
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Check featured repositories and local images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/check-profile.py
