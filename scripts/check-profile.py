@@ -13,7 +13,7 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_CARDS = {
     "./assets/wrapped/card-dotagents.svg": "beydah/dotagents",
-    "./assets/wrapped/card-n8n.svg": "beydah/n8n-ai-agent",
+    "./assets/wrapped/card-n8n.svg": "beydah/n8n-automations",
     "./assets/wrapped/card-binance.svg": "beydah/binance-trading-bot",
     "./assets/wrapped/card-cv.svg": "beydah/cv-analyser",
 }
