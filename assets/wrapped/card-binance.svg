@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="172" viewBox="0 0 480 172" role="img" aria-labelledby="title desc">
-  <title id="title">Binance Trading Bot</title>
-  <desc id="desc">Signal experiments and alerts</desc>
+  <title id="title">binance-trading-bot</title>
+  <desc id="desc">Strategy research and portfolio risk</desc>
   <rect x="1" y="1" width="478" height="170" rx="20" fill="#ff741f" stroke="#101014" stroke-width="2"/>
   <text x="24" y="35" fill="#101014" font-family="monospace" font-weight="700" font-size="15" letter-spacing="1.4">TRADING EXPERIMENT</text>
-  <text x="24" y="95" fill="#101014" font-family="system-ui, sans-serif" font-weight="850" font-size="35" letter-spacing="-1.5">Binance Trading Bot</text>
-  <text x="24" y="133" fill="#101014" font-family="system-ui, sans-serif" font-size="18">Signal experiments and alerts</text>
+  <text x="24" y="95" fill="#101014" font-family="system-ui, sans-serif" font-weight="850" font-size="35" letter-spacing="-1.5">binance-trading-bot</text>
+  <text x="24" y="133" fill="#101014" font-family="system-ui, sans-serif" font-size="18">Strategy research and portfolio risk</text>
   <g transform="translate(419 24)" fill="none" stroke="#101014" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 16l5-7 5 4 7-11M17 2h4v4"/></g>
 </svg>
