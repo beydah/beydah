@@ -8,12 +8,12 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/beydah/dotagents"><img src="./assets/wrapped/card-dotagents.svg" alt="DotAgents: portable skills, tools, tests, and workflows for coding agents" /></a></td>
-    <td width="50%"><a href="https://github.com/beydah/n8n-automations"><img src="./assets/wrapped/card-n8n.svg" alt="n8n-automations: versioned n8n agent workflows" /></a></td>
+    <td width="50%"><a href="https://github.com/beydah/dotagents"><img src="./assets/wrapped/card-dotagents.svg" alt="dotagents: portable skills, tools and tests for coding agents" /></a></td>
+    <td width="50%"><a href="https://github.com/beydah/n8n-automations"><img src="./assets/wrapped/card-n8n.svg" alt="n8n-automations: versioned workflow exports for AI agents" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/beydah/binance-trading-bot"><img src="./assets/wrapped/card-binance.svg" alt="Binance Trading Bot: signal experiments and alerts" /></a></td>
-    <td width="50%"><a href="https://github.com/beydah/CV-Analyser"><img src="./assets/wrapped/card-cv.svg" alt="CV Analyser: review PDF resumes against keywords in Windows" /></a></td>
+    <td width="50%"><a href="https://github.com/beydah/binance-trading-bot"><img src="./assets/wrapped/card-binance.svg" alt="binance-trading-bot: strategy research and portfolio risk" /></a></td>
+    <td width="50%"><a href="https://github.com/beydah/cv-analyser"><img src="./assets/wrapped/card-cv.svg" alt="cv-analyser: bilingual PDF resume ranking and comparison on Windows" /></a></td>
   </tr>
 </table>
 
