@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="172" viewBox="0 0 480 172" role="img" aria-labelledby="title desc">
-  <title id="title">CV Analyser</title>
-  <desc id="desc">Review PDF resumes against keywords</desc>
+  <title id="title">cv-analyser</title>
+  <desc id="desc">Bilingual PDF resume comparison</desc>
   <rect x="1" y="1" width="478" height="170" rx="20" fill="#cdb6ff" stroke="#101014" stroke-width="2"/>
   <text x="24" y="35" fill="#101014" font-family="monospace" font-weight="700" font-size="15" letter-spacing="1.4">WINDOWS APP</text>
-  <text x="24" y="95" fill="#101014" font-family="system-ui, sans-serif" font-weight="850" font-size="35" letter-spacing="-1.5">CV Analyser</text>
-  <text x="24" y="133" fill="#101014" font-family="system-ui, sans-serif" font-size="18">Review PDF resumes against keywords</text>
+  <text x="24" y="95" fill="#101014" font-family="system-ui, sans-serif" font-weight="850" font-size="35" letter-spacing="-1.5">cv-analyser</text>
+  <text x="24" y="133" fill="#101014" font-family="system-ui, sans-serif" font-size="18">Bilingual PDF resume comparison</text>
   <g transform="translate(419 24)" fill="none" stroke="#101014" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2h11l5 5v15H4zM14 2v6h6M8 12h8m-8 4h8"/></g>
 </svg>
