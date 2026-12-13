@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-label="beydah: AI-driven full-stack engineer, agents &amp; automation tools.">
+  <rect width="1280" height="380" rx="16" fill="#09090b" stroke="#232329" stroke-width="1.5"/>
+
+  <!-- Left Matte Editorial Identity -->
+  <g transform="translate(72, 76)">
+    <rect x="0" y="0" width="228" height="28" rx="6" fill="#131317" stroke="#27272a"/>
+    <circle cx="15" cy="14" r="3.5" fill="#fafafa"/>
+    <text x="28" y="18" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">BEYDAH SAGLAM · ISTANBUL</text>
+
+    <text x="0" y="102" fill="#fafafa" font-family="Inter, Geist, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="62" font-weight="750" letter-spacing="-2.0">beydah</text>
+    <text x="2" y="148" fill="#a1a1aa" font-family="Inter, Geist, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="19.5" font-weight="500">AI-driven full-stack engineer, agents &amp; automation tools.</text>
+
+    <g transform="translate(2, 182)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500">
+      <rect x="0" y="0" width="113" height="30" rx="6" fill="#131317" stroke="#27272a"/>
+      <text x="56.5" y="19.5" text-anchor="middle" fill="#d4d4d8">TypeScript</text>
+      <rect x="123" y="0" width="108" height="30" rx="6" fill="#131317" stroke="#27272a"/>
+      <text x="177.0" y="19.5" text-anchor="middle" fill="#d4d4d8">Python</text>
+      <rect x="241" y="0" width="108" height="30" rx="6" fill="#131317" stroke="#27272a"/>
+      <text x="295.0" y="19.5" text-anchor="middle" fill="#d4d4d8">AI Agents</text>
+    </g>
+  </g>
+
+  <!-- Right Minimalist 5-Pillar Matrix -->
+  <g transform="translate(720, 48)" font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <g transform="translate(0, 0)">
+      <rect width="484" height="48" rx="9" fill="#131317" stroke="#27272a"/>
+      <circle cx="22" cy="24" r="4" fill="#fafafa"/>
+      <text x="38" y="29" fill="#fafafa" font-size="15.5" font-weight="650">dotagents &amp; skill-sync</text>
+      <text x="462" y="28.5" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="12">Agent Tooling</text>
+    </g>
+    <g transform="translate(0, 58)">
+      <rect width="484" height="48" rx="9" fill="#131317" stroke="#27272a"/>
+      <circle cx="22" cy="24" r="4" fill="#ea4b71"/>
+      <text x="38" y="29" fill="#fafafa" font-size="15.5" font-weight="650">n8n-automations</text>
+      <text x="462" y="28.5" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="12">25 Workflows</text>
+    </g>
+    <g transform="translate(0, 116)">
+      <rect width="484" height="48" rx="9" fill="#131317" stroke="#27272a"/>
+      <circle cx="22" cy="24" r="4" fill="#22c55e"/>
+      <text x="38" y="29" fill="#fafafa" font-size="15.5" font-weight="650">Trading &amp; Market Bots</text>
+      <text x="462" y="28.5" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="12">CCXT / FastAPI</text>
+    </g>
+    <g transform="translate(0, 174)">
+      <rect width="484" height="48" rx="9" fill="#131317" stroke="#27272a"/>
+      <circle cx="22" cy="24" r="4" fill="#eab308"/>
+      <text x="38" y="29" fill="#fafafa" font-size="15.5" font-weight="650">Web &amp; Brand Products</text>
+      <text x="462" y="28.5" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="12">Next.js / React</text>
+    </g>
+    <g transform="translate(0, 232)">
+      <rect width="484" height="48" rx="9" fill="#131317" stroke="#27272a"/>
+      <circle cx="22" cy="24" r="4" fill="#a1a1aa"/>
+      <text x="38" y="29" fill="#fafafa" font-size="15.5" font-weight="650">beydahsaglam.com</text>
+      <text x="462" y="28.5" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="12">Portfolio</text>
+    </g>
+  </g>
+</svg>
